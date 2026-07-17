@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Revista Literaria — Los Hijos de Carmen Lyra</title>
+  <link rel="stylesheet" href="css/styles.css?v=2" />
+</head>
+<body>
+
+  <!-- ====================== PANTALLA DE ENTRADA ====================== -->
+  <section id="intro" class="intro">
+    <div class="intro-card">
+      <p class="kicker">Revista Literaria</p>
+      <h1 class="intro-title">Literatura Costarricense<br />e Identidad Nacional</h1>
+      <p class="intro-sub">Comunidad «Los Hijos de Carmen Lyra»</p>
+      <p class="intro-meta">Literatura Costarricense e Identidad Nacional · II-26 G-01</p>
+      <p class="intro-meta">Profesora: Heidy Jiménez López</p>
+      <button id="btnPresentar" class="btn-presentar" type="button">Presentar</button>
+      <p class="intro-hint">Pantalla completa · pasá las páginas con ← →  ·  salí con Esc</p>
+    </div>
+  </section>
+
+  <!-- ====================== MODO PRESENTACIÓN ====================== -->
+  <div id="stage" class="stage" hidden>
+
+    <div class="book-wrap">
+      <div id="book" class="book">
+
+        <!-- ---------- PÁGINA 1 — PORTADA ---------- -->
+        <div class="page page-cover" data-density="hard">
+          <div class="page-content cover">
+            <p class="kicker center">Revista Literaria</p>
+            <h2 class="cover-title">Literatura Costarricense<br />e Identidad Nacional</h2>
+            <p class="cover-sub">Comunidad «Los Hijos de Carmen Lyra»</p>
+            <div class="cover-illus">
+              <img src="images/cover.png" alt="Pueblo costarricense con su iglesia" />
+            </div>
+            <p class="cover-course">Literatura Costarricense e Identidad Nacional · II-26 G-01</p>
+            <p class="cover-prof">Profesora: Heidy Jiménez López</p>
+            <div class="autores">
+              <p class="kicker center">Autores</p>
+              <ul class="autores-list">
+                <li>Christian Paniagua Castro</li>
+                <li>Reyman Barquero Ramírez</li>
+                <li>Bryan Vega Ordóñez</li>
+                <li>Carlos Andrey Alcocer Tenorio</li>
+                <li>José Miguel Álvarez Jiménez</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---------- PÁGINA 2 — MAGÓN ---------- -->
+        <div class="page">
+          <div class="page-content author">
+            <header class="author-head">
+              <p class="kicker">Autor</p>
+              <h2 class="author-name">Manuel González Zeledón «Magón»</h2>
+              <p class="author-dates">San José, 1864 — 1936</p>
+              <p class="author-bio">Escritor, periodista y diplomático autodidacta, iniciador del costumbrismo en Costa Rica. Publicó «Nochebuena» (1895); Benemérito de la Patria en 1936.</p>
+            </header>
+
+            <article class="tale tale-alt">
+              <div class="tale-img"><img src="images/cacao.png" alt="El cacao" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">El cacao</h3>
+                <p class="tale-desc">Un campesino cultiva y cosecha cacao entre las adversidades del campo: retrato del ingenio y la tenacidad del tico.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> El campesino laborioso</p>
+                  <p><span class="lbl">Tema</span> El trabajo agrícola y la relación del hombre con la tierra.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tale">
+              <div class="tale-img"><img src="images/vida-milagros.png" alt="Vida y milagros" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">Vida y milagros</h3>
+                <p class="tale-desc">Los chismes y habladurías de un pueblo tejen su vida social; Magón la pinta con ironía y ternura.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> El vecino chismoso</p>
+                  <p><span class="lbl">Tema</span> La vida comunitaria y la idiosincrasia del costarricense.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tale tale-alt">
+              <div class="tale-img"><img src="images/dia-de-ano.png" alt="El día de año" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">El día de año</h3>
+                <p class="tale-desc">El Año Nuevo en una familia josefina de clase media: brindis, visitas y humor costumbrista.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> El patriarca jovial</p>
+                  <p><span class="lbl">Tema</span> Tradiciones festivas y valores familiares.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ---------- PÁGINA 3 — FERNÁNDEZ GUARDIA ---------- -->
+        <div class="page">
+          <div class="page-content author">
+            <header class="author-head">
+              <p class="kicker">Autor</p>
+              <h2 class="author-name">Ricardo Fernández Guardia</h2>
+              <p class="author-dates">Alajuela, 1867 — San José, 1950</p>
+              <p class="author-bio">Escritor e historiador; su libro «Cuentos ticos» (1901) marcó su giro costumbrista. Director de Archivos Nacionales; Benemérito de la Patria en 1944.</p>
+            </header>
+
+            <article class="tale tale-alt">
+              <div class="tale-img"><img src="images/entierro.png" alt="El entierro de Solís" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">El entierro de Solís</h3>
+                <p class="tale-desc">Un velorio reúne al pueblo y destapa hipocresías y emociones encontradas: la muerte como ritual social.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> El difunto Solís</p>
+                  <p><span class="lbl">Tema</span> La muerte como rito y la religiosidad popular.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tale">
+              <div class="tale-img"><img src="images/novena.png" alt="La novena" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">La novena</h3>
+                <p class="tale-desc">Una novena en un hogar mezcla fervor religioso con romances furtivos y rivalidades vecinales.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> La devota organizadora</p>
+                  <p><span class="lbl">Tema</span> Lo sagrado y lo profano en la cultura tica.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tale tale-alt">
+              <div class="tale-img"><img src="images/loro.png" alt="El loro de Doña Petra" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">El loro de Doña Petra</h3>
+                <p class="tale-desc">Un loro indiscreto desata malentendidos y expone los secretos del barrio josefino.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> Doña Petra</p>
+                  <p><span class="lbl">Tema</span> Humor costumbrista y la vida vecinal urbana.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ---------- PÁGINA 4 — AQUILEO ECHEVERRÍA ---------- -->
+        <div class="page">
+          <div class="page-content author">
+            <header class="author-head">
+              <p class="kicker">Autor</p>
+              <h2 class="author-name">Aquileo Echeverría</h2>
+              <p class="author-dates">San José, 1866 — Barcelona, 1909</p>
+              <p class="author-bio">Poeta Nacional de Costa Rica, primo de Magón y amigo de Rubén Darío. Su libro «Concherías» (1905) recoge el habla de los «conchos».</p>
+            </header>
+
+            <article class="tale tale-alt">
+              <div class="tale-img"><img src="images/bautizo.png" alt="El bautizo" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">El bautizo</h3>
+                <p class="tale-desc">Conchería sobre un bautizo campesino: ceremonia, fiesta y habla concha rebosante de alegría.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> El padrino campesino</p>
+                  <p><span class="lbl">Tema</span> Rituales populares y el habla campesina como identidad.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tale">
+              <div class="tale-img"><img src="images/carta.png" alt="La carta" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">La carta</h3>
+                <p class="tale-desc">Un campesino analfabeto dicta una carta; humor y ternura ante la brecha entre lo oral y lo escrito.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> El campesino dictante</p>
+                  <p><span class="lbl">Tema</span> La dignidad del habla popular en el mundo rural.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tale tale-alt">
+              <div class="tale-img"><img src="images/gavilan.png" alt="El gavilán" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">El gavilán</h3>
+                <p class="tale-desc">Un campesino pierde sus gallinas ante un gavilán; el episodio se vuelve metáfora de resiliencia.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> El campesino afectado</p>
+                  <p><span class="lbl">Tema</span> Vida rural y humor ante la adversidad.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ---------- PÁGINA 5 — JIMÉNEZ OREAMUNO ---------- -->
+        <div class="page">
+          <div class="page-content author">
+            <header class="author-head">
+              <p class="kicker">Autor</p>
+              <h2 class="author-name">Ricardo Jiménez Oreamuno</h2>
+              <p class="author-dates">«El Olimpo» — tres veces presidente de Costa Rica</p>
+              <p class="author-bio">Abogado, político y hombre de letras. Su obra literaria, menos conocida que su vida pública, retrata con agudeza los conflictos y dilemas morales de su época.</p>
+            </header>
+
+            <article class="tale tale-alt">
+              <div class="tale-img"><img src="images/herencia.png" alt="La herencia" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">La herencia</h3>
+                <p class="tale-desc">Tras la muerte del patriarca, el reparto de la herencia enfrenta a la familia y revela su verdadero carácter.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> El hijo mayor</p>
+                  <p><span class="lbl">Tema</span> Codicia, valores familiares y solidaridad.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tale">
+              <div class="tale-img"><img src="images/vecino.png" alt="El vecino" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">El vecino</h3>
+                <p class="tale-desc">Un conflicto menor entre vecinos destapa rencores profundos; ironía sobre la convivencia urbana.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> El vecino conflictivo</p>
+                  <p><span class="lbl">Tema</span> Convivencia vecinal y tensiones sociales.</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="tale tale-alt">
+              <div class="tale-img"><img src="images/deuda.png" alt="La deuda" /></div>
+              <div class="tale-body">
+                <h3 class="tale-title">La deuda</h3>
+                <p class="tale-desc">Un hombre honrado sacrifica todo para saldar una deuda y cumplir su palabra empeñada.</p>
+                <div class="meta">
+                  <p><span class="lbl">Personaje</span> El deudor honrado</p>
+                  <p><span class="lbl">Tema</span> El honor y la responsabilidad moral.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ---------- PÁGINA 6 — CONTRAPORTADA ---------- -->
+        <div class="page page-cover" data-density="hard">
+          <div class="page-content backcover">
+            <div class="back-inner">
+              <h2 class="back-title">Literatura Costarricense e Identidad Nacional</h2>
+              <p class="back-sub">Comunidad «Los Hijos de Carmen Lyra»</p>
+              <p class="back-meta">II-26 G-01 · Profesora: Heidy Jiménez López</p>
+              <p class="back-fin">Fin</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+  <script src="js/main.js?v=2"></script>
+</body>
+</html>
